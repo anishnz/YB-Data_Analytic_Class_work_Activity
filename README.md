@@ -1,6 +1,6 @@
 # MSE 803 Data Analytics – Class Work Activities
 
-This repository has my Python class work for the course **MSE 803 Data Analytics** (Yoobee College, 2026).
+This repository has my Python class work for the course **MSE 803 Data Analytics** (2026).
 The work is organised by week. Each question has its own `.py` file with the question, what to find,
 a step-by-step algorithm, the code and the real output.
 
